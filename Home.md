@@ -1,6 +1,8 @@
 # Table of Contents
 [Welcome to the TWC101 wiki!](#Welcome-to-the-TWC101-wiki!)
+
 [Learning Markdown](#Learning-Markdown)
+
 [How to Create a Table](#How-to-Create-a-Table)
 
 
